@@ -182,7 +182,7 @@ Make sure the following are installed:
 ### Installation & Run Steps
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/Imtiaz-Ali17314/One-to-Many-Relation-Larvel.git
+    git clone https://github.com/imtiazaly/One-to-Many-Relation-Larvel.git
     cd One-to-Many-Relation-Larvel
     ```
 2.  **Install Composer Dependencies**:
